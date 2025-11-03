@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Daily Planner</h1>
+      <div class="date-picker">
+        <label for="date">Pilih Tanggal:</label>
+        <input type="date" id="date" />
+      </div>
+
+      <div class="form">
+        <input type="text" id="task" />
+        <input type="time" id="start-time" />
+        <input type="time" id="end-time" />
+        <input type="text" id="note" />
+        <button id="add-button">Simpan</button>
+      </div>
+
+      <div class="task-list">
+        <h2>Daftar Kegiatan</h2>
+        <ul id="task-list"></ul>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
